@@ -9,7 +9,7 @@
   &nbsp;·&nbsp;
   <a href="https://calendar.google.com/calendar/render?cid=webcal://quantchallenges.com/challenges/calendar.ics"><strong>Add .ics Calendar</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://quantchallenges.com/problems"><strong>85 Interview Problems</strong></a>
+  <a href="https://quantchallenges.com/problems"><strong>100 Interview Problems</strong></a>
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/tools/80-in-8-mental-math"><strong>80-in-8 &amp; Sequences</strong></a>
   &nbsp;·&nbsp;
@@ -38,7 +38,7 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 
 1. **Never miss a deadline:** [Add the live `.ics` calendar to Google Calendar](https://calendar.google.com/calendar/render?cid=webcal://quantchallenges.com/challenges/calendar.ics), open in [Apple / Outlook](webcal://quantchallenges.com/challenges/calendar.ics), or follow the [Atom/RSS feed](https://quantchallenges.com/challenges/feed.xml).
 2. **Pick an active competition below:** enter a dated student/global contest or a weekly recurring alpha tournament.
-3. **Train for prop-firm screens free:** practice [Optiver 80-in-8 mental math](https://quantchallenges.com/tools/80-in-8-mental-math), [Number Sequences (26-in-20)](https://quantchallenges.com/tools/number-sequences), [Market-Making Game](https://quantchallenges.com/tools/market-making-game), and [85 worked quant interview problems](https://quantchallenges.com/problems).
+3. **Train for prop-firm screens free:** practice [Optiver 80-in-8 mental math](https://quantchallenges.com/tools/80-in-8-mental-math), [Number Sequences (26-in-20)](https://quantchallenges.com/tools/number-sequences), [Market-Making Game](https://quantchallenges.com/tools/market-making-game), and [100 worked quant interview problems](https://quantchallenges.com/problems).
 
 ---
 
@@ -189,7 +189,8 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 | **Market-Making Game** | 5 interview scenarios (dice, cards, earnings vol, informed sharks) with 100-point debrief | [Play Simulator](https://quantchallenges.com/tools/market-making-game) |
 | **Jane Street Estimathon Trainer** | Official 13-in-30 confidence-interval Fermi game across 54 prompts with `2^misses` scoring | [Play Estimathon](https://quantchallenges.com/tools/estimathon-fermi-trainer) |
 | **Optiver Zap-N & Mock OA** | 4-tile Number Box arithmetic solver plus timed SIG 17-in-60 & Citadel 15-in-30 probability OAs | [Launch Mock OA](https://quantchallenges.com/tools/zap-n-and-mock-oa) |
-| **85 Worked Interview Problems** | Searchable Probability, EV, Markov, Options & Brainteaser bank with live numeric answer checking | [Solve Problems](https://quantchallenges.com/problems) |
+| **100 Worked Interview Problems** | Searchable Probability, EV, Markov, Options & Brainteaser bank with live numeric answer checking | [Solve Problems](https://quantchallenges.com/problems) |
+| **14-Day Study Roadmap** | Structured 2-week interview sprint combining every simulator, cheat sheet & live readiness stats | [Start Roadmap](https://quantchallenges.com/roadmap) |
 | **Options & Greeks Trainer** | Live Black-Scholes pricer, interactive payoff curve, all 5 Greeks & 14 put-call parity drills | [Open Options Trainer](https://quantchallenges.com/tools/options-greeks-and-parity) |
 | **Formula Cheat Sheet (PDF)** | Print-ready 8-section quant interview reference: Bayes, 9 distributions, Markov, Greeks & Kelly | [Open Cheat Sheet](https://quantchallenges.com/cheatsheet) |
 | **Pay Explorer & Kelly / Sharpe** | Filter 121 live official USD base salary ranges, compute fractional Kelly & Sharpe t-stats | [Open Calculator](https://quantchallenges.com/tools/quant-comp-and-kelly) |
@@ -219,6 +220,7 @@ Explore all **94 firm hubs**: **[quantchallenges.com/firms](https://quantchallen
 Complementary open-source quantitative finance, systematic trading, AI-in-finance, and quant interview repositories:
 
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — Insanely curated list of libraries, packages, and resources for quantitative finance across Python, C++, R, and Rust.
+- [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance) — Curated open-source financial AI papers, deep reinforcement learning trading frameworks, FinRL benchmarks, and market datasets.
 - [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) — Curated library of systematic trading strategies, backtesting frameworks, research blogs, and courses.
 - [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) — Systematic trading resources, execution libraries, market data tools, and engineering references.
 - [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) — Curated papers, datasets, and tooling for machine learning and AI in quantitative finance.
