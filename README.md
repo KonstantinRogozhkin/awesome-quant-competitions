@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://quantchallenges.com/?utm_source=github&utm_medium=awesome_list">
-    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 606 direct-employer ATS quant jobs">
+    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 599 direct-employer ATS quant jobs">
   </a>
 </p>
 
@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/cheatsheet?utm_source=github&utm_medium=awesome_list"><strong>Formula Cheat Sheet</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=awesome_list"><strong>Direct ATS Jobs (606)</strong></a>
+  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=awesome_list"><strong>Direct ATS Jobs (599)</strong></a>
 </p>
 
 An official-source, daily-verified directory for **quantitative trading competitions**, **financial ML benchmarks**, **student fellowships**, **free interview drills**, and **direct-employer ATS quant openings** (2026–2027). Every competition links straight to organizer HTTPS rules; every live job is parsed directly from Greenhouse, Ashby, or Lever with zero fabricated salary estimates.
@@ -26,7 +26,7 @@ An official-source, daily-verified directory for **quantitative trading competit
 
 <p align="center">
   <a href="https://quantchallenges.com/reports/state-of-quant-2026-2027?utm_source=github&utm_medium=awesome_list">
-    <img src="./assets/readme/pay-benchmark.svg" width="100%" alt="Employer-stated quant base pay median midpoints across 121 live direct-ATS roles: internships, quant dev, quant research, trading and new-grad">
+    <img src="./assets/readme/pay-benchmark.svg" width="100%" alt="Employer-stated quant base pay median midpoints across 122 live direct-ATS roles: internships, quant dev, quant research, trading and new-grad">
   </a>
 </p>
 
@@ -168,7 +168,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 ## Why This List Doesn't Rot
 
 <p align="center">
-  <img src="./assets/readme/architecture.svg" width="100%" alt="Three-stage daily pipeline from official organizer URLs and 86 public ATS boards through automated freshness checks into quantchallenges.com, this README, and .ics feeds">
+  <img src="./assets/readme/architecture.svg" width="100%" alt="Three-stage daily pipeline from official organizer URLs and 84 public ATS boards through automated freshness checks into quantchallenges.com, this README, and .ics feeds">
 </p>
 
 - **No stale "open" badges:** fixed-deadline contests expire automatically once cutoffs pass or source checks age past 45 days.
@@ -194,7 +194,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 | **14-Day Study Roadmap** | Structured 2-week interview sprint combining every simulator, cheat sheet & live readiness stats | [Start Roadmap](https://quantchallenges.com/roadmap) |
 | **Options & Greeks Trainer** | Live Black-Scholes pricer, interactive payoff curve, all 5 Greeks & 14 put-call parity drills | [Open Options Trainer](https://quantchallenges.com/tools/options-greeks-and-parity) |
 | **Formula Cheat Sheet (PDF)** | Print-ready 8-section quant interview reference: Bayes, 9 distributions, Markov, Greeks & Kelly | [Open Cheat Sheet](https://quantchallenges.com/cheatsheet) |
-| **Pay Explorer & Kelly / Sharpe** | Filter 121 live official USD base salary ranges, compute fractional Kelly & Sharpe t-stats | [Open Calculator](https://quantchallenges.com/tools/quant-comp-and-kelly) |
+| **Pay Explorer & Kelly / Sharpe** | Filter 122 live official USD base salary ranges, compute fractional Kelly & Sharpe t-stats | [Open Calculator](https://quantchallenges.com/tools/quant-comp-and-kelly) |
 | **26 Firm Comparisons (vs)** | Head-to-head matchups (Jane Street vs Citadel, Optiver vs IMC) powered by live ATS roles & pay | [Compare Firms](https://quantchallenges.com/compare) |
 | **State of Quant 2026–2027** | Live benchmark charts for median pay by track/seniority, top 10 hiring cities & visa disclosure | [Read Report](https://quantchallenges.com/reports/state-of-quant-2026-2027) |
 
@@ -210,7 +210,7 @@ Explore all **95 firm hubs**: **[quantchallenges.com/firms](https://quantchallen
 
 ### High-Intent Job Hubs & Strategy Playbooks
 
-- **Direct ATS Job Hubs:** [2027 Internships (90)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (121)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
+- **Direct ATS Job Hubs:** [2027 Internships (88)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (122)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
 - **Editorial Playbooks:** [Jane Street vs Citadel vs Optiver vs IMC](https://quantchallenges.com/guides/jane-street-vs-citadel-vs-optiver-vs-imc-2027) · [Options Pricing & Greeks Guide](https://quantchallenges.com/guides/options-pricing-and-greeks-quant-interview-guide-2027) · [2026–2027 Calendar Guide](https://quantchallenges.com/guides/quant-competition-calendar-2026-2027) · [Numerai vs CrunchDAO vs WorldQuant](https://quantchallenges.com/guides/numerai-vs-crunchdao-vs-worldquant-brain) · [Prop Firm vs Hedge Fund](https://quantchallenges.com/guides/prop-trading-firm-vs-quant-hedge-fund-2027) · [C++ vs Python vs OCaml](https://quantchallenges.com/guides/cpp-vs-python-vs-ocaml-in-quant-trading-2027) · [All 20 Guides](https://quantchallenges.com/guides)
 - **Machine-Readable & LLM Feeds:** [`calendar.ics`](https://quantchallenges.com/challenges/calendar.ics) · [`feed.xml`](https://quantchallenges.com/challenges/feed.xml) · [`/challenges.md`](https://quantchallenges.com/challenges.md) · [`/jobs.md`](https://quantchallenges.com/jobs.md) · [`/llms.txt`](https://quantchallenges.com/llms.txt)
 
