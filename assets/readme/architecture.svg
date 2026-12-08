@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="arch-title arch-desc">
   <title id="arch-title">Daily Official-Source Verification Pipeline</title>
-  <desc id="arch-desc">Three-stage architecture showing how official organizer URLs and 94 public ATS boards flow through freshness validation into quantchallenges.com, this README, and live .ics/Atom feeds.</desc>
+  <desc id="arch-desc">Three-stage architecture showing how official organizer URLs and 96 public ATS boards flow through freshness validation into quantchallenges.com, this README, and live .ics/Atom feeds.</desc>
 
   <rect width="1200" height="320" rx="16" fill="#070908"/>
   <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#29332b" stroke-width="1"/>
@@ -12,7 +12,7 @@
     <rect x="0" y="0" width="330" height="3" fill="#c7ff4a"/>
     <text x="22" y="38" fill="#c7ff4a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">01 · PRIMARY SOURCES</text>
     <text x="22" y="78" fill="#f1f2e8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600">Organizer HTTPS rules</text>
-    <text x="22" y="114" fill="#d8dccd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">94 direct ATS boards</text>
+    <text x="22" y="114" fill="#d8dccd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">96 direct ATS boards</text>
     <text x="22" y="148" fill="#a8b3aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19">Greenhouse · Ashby · Lever</text>
     <text x="22" y="180" fill="#95d3c1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Zero aggregators</text>
   </g>
