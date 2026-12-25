@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list">
-    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 596 direct-employer ATS quant jobs">
+    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 598 direct-employer ATS quant jobs">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://quantchallenges.com/challenges/open?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Open Competitions (77)</strong></a>
+  <a href="https://quantchallenges.com/challenges/open?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Open Competitions (78)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/challenges/calendar?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Add .ics Calendar</strong></a>
   &nbsp;·&nbsp;
@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/cheatsheet?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Formula Cheat Sheet</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (596)</strong></a>
+  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (598)</strong></a>
 </p>
 
 An official-source, daily-verified directory for **quantitative trading competitions**, **financial ML benchmarks**, **student fellowships**, **free interview drills**, and **direct-employer ATS quant openings** (2026–2027). Every competition links straight to organizer HTTPS rules; every live job is parsed directly from Greenhouse, Ashby, or Lever with zero fabricated salary estimates.
@@ -26,7 +26,7 @@ An official-source, daily-verified directory for **quantitative trading competit
 
 <p align="center">
   <a href="https://quantchallenges.com/reports/state-of-quant-2026-2027?utm_source=github&utm_medium=referral&utm_campaign=awesome_list">
-    <img src="./assets/readme/pay-benchmark.svg" width="100%" alt="Employer-stated quant base pay median midpoints across 116 live direct-ATS roles: internships, quant dev, quant research, trading and new-grad">
+    <img src="./assets/readme/pay-benchmark.svg" width="100%" alt="Employer-stated quant base pay median midpoints across 117 live direct-ATS roles: internships, quant dev, quant research, trading and new-grad">
   </a>
 </p>
 
@@ -60,6 +60,7 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 | [Five Rings QT Connect 2027 (Quantitative Trading…](https://quantchallenges.com/challenges/five-rings-qt-connect-2027-quantitative-trading-discovery-program-qc-3017) | Five Rings | Reg: `2027-01-04` | Funded 2-day NYC trading discovery program… | [Rules](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) |
 | [Akuna Capital Trading Sneak Peek Program 2027](https://quantchallenges.com/challenges/akuna-capital-trading-sneak-peek-program-2027-qc-3022) | Akuna Capital | Session: `2027-01-04` | Funded Chicago options market-making program… | [Rules](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) |
 | [Fall 2026 FutureEval Bot Tournament](https://quantchallenges.com/challenges/fall-2026-futureeval-bot-tournament-qc-2934) | Metaculus / FutureEval | Submit: `2027-01-06` | $50,000 prize pool | [Rules](https://www.metaculus.com/tournament/fall-futureeval-2026/) |
+| [G-Research Women in Quant Finance 2027](https://quantchallenges.com/challenges/g-research-women-in-quant-finance-2027-qc-3037) | G-Research | Session: `2027-01-10` | Funded London workshop (1 night's… | [Rules](https://www.gresearch.com/events/women-in-quant-finance-2027/) |
 | [QuantFest — D³ Fest 2026–27 (IIIT Bhubaneswar)](https://quantchallenges.com/challenges/quantfest-d3-fest-2026-27-iiit-bhubaneswar-qc-3026) | Tech Society, IIIT Bhubaneswar | Reg: `2027-01-11` | ₹15,000 INR winner cash prize + certificate | [Rules](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) |
 | [Citadel Datathons](https://quantchallenges.com/challenges/citadel-datathons-qc-2735) | Citadel / Citadel Securities /… | Reg: `2027-01-11` | Cash prize and eligibility to interview with… | [Rules](https://www.citadel.com/careers/programs-and-events/datathons/) |
 | [Citadel Fixed Income and Macro Central Bank…](https://quantchallenges.com/challenges/citadel-fixed-income-and-macro-central-bank-challenge-2027-qc-2736) | Citadel | Reg: `2027-01-14` | Cash prizes (amount undisclosed), travel &… | [Rules](https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/) |
@@ -187,6 +188,7 @@ Browse all 25 series: **[quantchallenges.com/series](https://quantchallenges.com
 | [Akuna Capital Trading Sneak Peek Program 2027](https://quantchallenges.com/challenges/akuna-capital-trading-sneak-peek-program-2027-qc-3022) | Akuna Capital | Applications open | Funded Chicago options market-making program… | [Rules](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) |
 | [AQR Discovery — Early Engagement Program (2027)](https://quantchallenges.com/challenges/aqr-discovery-early-engagement-program-2027-qc-3024) | AQR Capital Management | Applications open | On-site quantitative finance immersion in… | [Rules](https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645) |
 | [Point72 Data Research Fellowship (Market…](https://quantchallenges.com/challenges/point72-data-research-fellowship-market-intelligence-qc-3025) | Point72 | Applications open | $112,500 USD annualized base salary… | [Rules](https://job-boards.greenhouse.io/point72/jobs/8883820002) |
+| [G-Research Women in Quant Finance 2027](https://quantchallenges.com/challenges/g-research-women-in-quant-finance-2027-qc-3037) | G-Research | Applications open | Funded London workshop (1 night's… | [Rules](https://www.gresearch.com/events/women-in-quant-finance-2027/) |
 | [D.E. Shaw Quantitative & Tech Fellowships](https://quantchallenges.com/challenges/d-e-shaw-quantitative-and-tech-fellowships-qc-2958) | D.E. Shaw | Annual cohorts | Paid educational fellowships with stipends… | [Rules](https://www.deshaw.com/careers/fellowships) |
 | [Citadel GQS PhD Fellowship](https://quantchallenges.com/challenges/citadel-gqs-phd-fellowship-qc-2973) | Citadel | Opens 01 Dec | $150,000 grant per fellow (3 fellowships… | [Rules](https://www.citadel.com/careers/programs-and-events/gqs-phd-fellowship/) |
 | [Susquehanna PhD Fellowship Program](https://quantchallenges.com/challenges/susquehanna-phd-fellowship-program-qc-2984) | Susquehanna… | Watch next cycle | $200,000 unrestricted 2-year gift (U.S.);… | [Rules](https://sig.com/careers/fellowships/) |
@@ -206,7 +208,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 
 - **No stale "open" badges:** fixed-deadline contests expire automatically once cutoffs pass or source checks age past 45 days.
 - **No aggregator middlemen:** every contest links to organizer HTTPS rules and every live job links directly to Greenhouse, Ashby, or Lever.
-- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-24`).
+- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-25`).
 
 ---
 
@@ -227,7 +229,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 | **14-Day Study Roadmap** | Structured 2-week interview sprint combining every simulator, cheat sheet & live readiness stats | [Start Roadmap](https://quantchallenges.com/roadmap) |
 | **Options & Greeks Trainer** | Live Black-Scholes pricer, interactive payoff curve, all 5 Greeks & 14 put-call parity drills | [Open Options Trainer](https://quantchallenges.com/tools/options-greeks-and-parity) |
 | **Formula Cheat Sheet (PDF)** | Print-ready 8-section quant interview reference: Bayes, 9 distributions, Markov, Greeks & Kelly | [Open Cheat Sheet](https://quantchallenges.com/cheatsheet) |
-| **Pay Explorer & Kelly / Sharpe** | Filter 116 live official USD base salary ranges, compute fractional Kelly & Sharpe t-stats | [Open Calculator](https://quantchallenges.com/tools/quant-comp-and-kelly) |
+| **Pay Explorer & Kelly / Sharpe** | Filter 117 live official USD base salary ranges, compute fractional Kelly & Sharpe t-stats | [Open Calculator](https://quantchallenges.com/tools/quant-comp-and-kelly) |
 | **26 Firm Comparisons (vs)** | Head-to-head matchups (Jane Street vs Citadel, Optiver vs IMC) powered by live ATS roles & pay | [Compare Firms](https://quantchallenges.com/compare) |
 | **State of Quant 2026–2027** | Live benchmark charts for median pay by track/seniority, top 10 hiring cities & visa disclosure | [Read Report](https://quantchallenges.com/reports/state-of-quant-2026-2027) |
 
@@ -243,7 +245,7 @@ Explore all **121 firm hubs**: **[quantchallenges.com/firms](https://quantchalle
 
 ### High-Intent Job Hubs & Strategy Playbooks
 
-- **Direct ATS Job Hubs:** [2027 Internships (69)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (116)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
+- **Direct ATS Job Hubs:** [2027 Internships (70)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (117)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
 - **Editorial Playbooks:** [Jane Street vs Citadel vs Optiver vs IMC](https://quantchallenges.com/guides/jane-street-vs-citadel-vs-optiver-vs-imc-2027) · [Options Pricing & Greeks Guide](https://quantchallenges.com/guides/options-pricing-and-greeks-quant-interview-guide-2027) · [2026–2027 Calendar Guide](https://quantchallenges.com/guides/quant-competition-calendar-2026-2027) · [Numerai vs CrunchDAO vs WorldQuant](https://quantchallenges.com/guides/numerai-vs-crunchdao-vs-worldquant-brain) · [Prop Firm vs Hedge Fund](https://quantchallenges.com/guides/prop-trading-firm-vs-quant-hedge-fund-2027) · [C++ vs Python vs OCaml](https://quantchallenges.com/guides/cpp-vs-python-vs-ocaml-in-quant-trading-2027) · [All 20 Guides](https://quantchallenges.com/guides)
 - **Machine-Readable & LLM Feeds:** [`calendar.ics`](https://quantchallenges.com/challenges/calendar.ics) · [`feed.xml`](https://quantchallenges.com/challenges/feed.xml) · [`/challenges.md`](https://quantchallenges.com/challenges.md) · [`/jobs.md`](https://quantchallenges.com/jobs.md) · [`/llms.txt`](https://quantchallenges.com/llms.txt)
 
