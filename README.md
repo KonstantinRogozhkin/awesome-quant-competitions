@@ -50,7 +50,6 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 
 | Competition | Organizer | Cutoff | Stated Reward | Source |
 | --- | --- | --- | --- | --- |
-| [UNIVION: CHRONOS DE NOVO — Quant Finance Track](https://quantchallenges.com/challenges/univion-chronos-de-novo-quant-finance-track-qc-2989) | SIEEDS Foundation (IIT Delhi) | Reg: `2026-12-25` | 100 finalist spots at IIT Delhi 36-hour… | [Rules](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) |
 | [Quantathon '26 (IIT Madras × MSE)](https://quantchallenges.com/challenges/quantathon-26-iit-madras-mse-qc-3002) | Pareto (IIT Madras) × Giffen… | Reg: `2026-12-26` | ₹20,000 INR cash prize pool (₹10,000 /… | [Rules](https://unstop.com/competitions/quantathon-iit-madras-1755816) |
 | [Quantpedia Awards 2027](https://quantchallenges.com/challenges/quantpedia-awards-2027-qc-2959) | Quantpedia | Submit: `2026-12-31` | $25,000 total prize pool | [Rules](https://quantpedia.com/quantpedia-awards-2027/) |
 | [Citadel EQR PhD Fellowship](https://quantchallenges.com/challenges/citadel-eqr-phd-fellowship-qc-2972) | Citadel | Reg: `2026-12-31` | $150,000 grant per fellow (2 fellowships… | [Rules](https://www.citadel.com/careers/programs-and-events/eqr-phd-fellowship/) |
@@ -93,6 +92,7 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 | [Iran & Energy Challenge](https://quantchallenges.com/challenges/iran-and-energy-challenge-qc-2970) | Good Judgment Open | Submit: `2027-07-01` | Good Judgment Open leaderboard rankings &… | [Rules](https://www.gjopen.com/challenges/137-iran-energy-challenge) |
 | [Call for Working Papers 2028 Jack Treynor Prize](https://quantchallenges.com/challenges/call-for-working-papers-2028-jack-treynor-prize-qc-2904) | Q Group / Institute for… | Submit: `2027-07-16` | Travel and accommodations funding for one… | [Rules](https://q-group.org/Call-for-Working-Papers) |
 | [Global AI Quantitative Trading Championship (GATC…](https://quantchallenges.com/challenges/global-ai-quantitative-trading-championship-gatc-season-1-qc-3031) | GATL × TQX.AI | Reg: `2027-07-31` | HKD 2.5M (~US$320K) annual pool (cash +… | [Rules](https://www.tqx.ai/) |
+| [Five Rings LINK 2027: Software Development…](https://quantchallenges.com/challenges/five-rings-link-2027-software-development-intensive-program-qc-3038) | Five Rings | Session: `2027-08-09` | $2,000 stipend + NYC travel, housing, and… | [Rules](https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008) |
 | [2027 UChicago AI-Enabled Investing Competition](https://quantchallenges.com/challenges/2027-uchicago-ai-enabled-investing-competition-qc-3016) | University of Chicago Career… | Session: `2027-09-17` | Recognition & direct feedback from senior… | [Rules](https://ucib.wufoo.com/forms/z1q0ru5f1wg59qw/) |
 | [The Economist: The World Ahead 2027](https://quantchallenges.com/challenges/the-economist-the-world-ahead-2027-qc-2966) | Good Judgment Open / The… | Submit: `2027-10-03` | Leaderboard recognition & Superforecaster… | [Rules](https://www.gjopen.com/challenges/150-the-economist-the-world-ahead-2027) |
 | [A Challenge of Interest — 2027](https://quantchallenges.com/challenges/a-challenge-of-interest-2027-qc-2964) | Good Judgment Open | Submit: `2028-01-01` | Good Judgment Open leaderboard rankings &… | [Rules](https://www.gjopen.com/challenges/149-a-challenge-of-interest-2027) |
@@ -189,6 +189,7 @@ Browse all 25 series: **[quantchallenges.com/series](https://quantchallenges.com
 | [AQR Discovery — Early Engagement Program (2027)](https://quantchallenges.com/challenges/aqr-discovery-early-engagement-program-2027-qc-3024) | AQR Capital Management | Applications open | On-site quantitative finance immersion in… | [Rules](https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645) |
 | [Point72 Data Research Fellowship (Market…](https://quantchallenges.com/challenges/point72-data-research-fellowship-market-intelligence-qc-3025) | Point72 | Applications open | $112,500 USD annualized base salary… | [Rules](https://job-boards.greenhouse.io/point72/jobs/8883820002) |
 | [G-Research Women in Quant Finance 2027](https://quantchallenges.com/challenges/g-research-women-in-quant-finance-2027-qc-3037) | G-Research | Applications open | Funded London workshop (1 night's… | [Rules](https://www.gresearch.com/events/women-in-quant-finance-2027/) |
+| [Five Rings LINK 2027: Software Development…](https://quantchallenges.com/challenges/five-rings-link-2027-software-development-intensive-program-qc-3038) | Five Rings | Applications open | $2,000 stipend + NYC travel, housing, and… | [Rules](https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008) |
 | [D.E. Shaw Quantitative & Tech Fellowships](https://quantchallenges.com/challenges/d-e-shaw-quantitative-and-tech-fellowships-qc-2958) | D.E. Shaw | Annual cohorts | Paid educational fellowships with stipends… | [Rules](https://www.deshaw.com/careers/fellowships) |
 | [Citadel GQS PhD Fellowship](https://quantchallenges.com/challenges/citadel-gqs-phd-fellowship-qc-2973) | Citadel | Opens 01 Dec | $150,000 grant per fellow (3 fellowships… | [Rules](https://www.citadel.com/careers/programs-and-events/gqs-phd-fellowship/) |
 | [Susquehanna PhD Fellowship Program](https://quantchallenges.com/challenges/susquehanna-phd-fellowship-program-qc-2984) | Susquehanna… | Watch next cycle | $200,000 unrestricted 2-year gift (U.S.);… | [Rules](https://sig.com/careers/fellowships/) |
@@ -208,7 +209,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 
 - **No stale "open" badges:** fixed-deadline contests expire automatically once cutoffs pass or source checks age past 45 days.
 - **No aggregator middlemen:** every contest links to organizer HTTPS rules and every live job links directly to Greenhouse, Ashby, or Lever.
-- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-25`).
+- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-26`).
 
 ---
 
