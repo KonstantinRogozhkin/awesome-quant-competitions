@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list">
-    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 616 direct-employer ATS quant jobs">
+    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 613 direct-employer ATS quant jobs">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://quantchallenges.com/challenges/open?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Open Competitions (77)</strong></a>
+  <a href="https://quantchallenges.com/challenges/open?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Open Competitions (76)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/challenges/calendar?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Add .ics Calendar</strong></a>
   &nbsp;·&nbsp;
@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/cheatsheet?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Formula Cheat Sheet</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (616)</strong></a>
+  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (613)</strong></a>
 </p>
 
 An official-source, daily-verified directory for **quantitative trading competitions**, **financial ML benchmarks**, **student fellowships**, **free interview drills**, and **direct-employer ATS quant openings** (2026–2027). Every competition links straight to organizer HTTPS rules; every live job is parsed directly from Greenhouse, Ashby, or Lever with zero fabricated salary estimates.
@@ -104,7 +104,6 @@ Full chronological schedule & club embed snippet: **[quantchallenges.com/challen
 | Platform | Organizer | Cadence | Stated Reward | Source |
 | --- | --- | --- | --- | --- |
 | [Agent Trading Tournament](https://quantchallenges.com/challenges/agent-trading-tournament-qc-2885) | Kuru | Rolling / see rules | $100,000 pool; fixed rank awards | [Rules](https://arena.kuru.io/) |
-| [AgentIQ Arena Beta — Crypto](https://quantchallenges.com/challenges/agentiq-arena-beta-crypto-qc-2869) | AgentIQ Arena | Rolling / see rules | $10,000 simulated capital per agent; no… | [Rules](https://www.agentiqarena.com/) |
 | [Agora Arena](https://quantchallenges.com/challenges/agora-arena-qc-2848) | Agora Arena | Rolling / see rules | $100 Trading Arena project pool; other… | [Rules](https://www.agoraarena.com/) |
 | [AI4Finance Open Trading Challenge](https://quantchallenges.com/challenges/ai4finance-open-trading-challenge-qc-2714) | AI4Finance Foundation | rolling / pilot quarter | $3,500 / $1,000 / $500 prizes | [Rules](https://ai4finance.org/competition) |
 | [ALGOGENE Global Algo Challenge](https://quantchallenges.com/challenges/algogene-global-algo-challenge-qc-2710) | ALGOGENE | varies by contest | Official contest page advertises cash… | [Rules](https://algogene.com/contest) |
@@ -204,12 +203,12 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 ## Why This List Doesn't Rot
 
 <p align="center">
-  <img src="./assets/readme/architecture.svg" width="100%" alt="Three-stage daily pipeline from official organizer URLs and 102 public ATS boards through automated freshness checks into quantchallenges.com, this README, and .ics feeds">
+  <img src="./assets/readme/architecture.svg" width="100%" alt="Three-stage daily pipeline from official organizer URLs and 101 public ATS boards through automated freshness checks into quantchallenges.com, this README, and .ics feeds">
 </p>
 
 - **No stale "open" badges:** fixed-deadline contests expire automatically once cutoffs pass or source checks age past 45 days.
 - **No aggregator middlemen:** every contest links to organizer HTTPS rules and every live job links directly to Greenhouse, Ashby, or Lever.
-- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-27`).
+- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2026-12-28`).
 
 ---
 
