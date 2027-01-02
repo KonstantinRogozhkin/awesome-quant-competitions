@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list">
-    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 620 direct-employer ATS quant jobs">
+    <img src="./assets/readme/hero.svg" width="100%" alt="Awesome Quant Competitions — verified trading contests, student fellowships, live upcoming cutoffs, and 619 direct-employer ATS quant jobs">
   </a>
 </p>
 
@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://quantchallenges.com/cheatsheet?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Formula Cheat Sheet</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (620)</strong></a>
+  <a href="https://quantchallenges.com/jobs?utm_source=github&utm_medium=referral&utm_campaign=awesome_list"><strong>Direct ATS Jobs (619)</strong></a>
 </p>
 
 An official-source, daily-verified directory for **quantitative trading competitions**, **financial ML benchmarks**, **student fellowships**, **free interview drills**, and **direct-employer ATS quant openings** (2027–2028). Every competition links straight to organizer HTTPS rules; every live job is parsed directly from Greenhouse, Ashby, or Lever with zero fabricated salary estimates.
@@ -50,14 +50,12 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 
 | Competition | Organizer | Cutoff | Stated Reward | Source |
 | --- | --- | --- | --- | --- |
-| [Metaculus Cup Fall 2026](https://quantchallenges.com/challenges/metaculus-cup-fall-2026-qc-2933) | Metaculus | Submit: `2027-01-01` | $5,000 prize pool | [Rules](https://www.metaculus.com/tournament/metaculus-cup-fall-2026/) |
 | [Five Rings QT Connect 2027 (Quantitative Trading…](https://quantchallenges.com/challenges/five-rings-qt-connect-2027-quantitative-trading-discovery-program-qc-3017) | Five Rings | Reg: `2027-01-04` | Funded 2-day NYC trading discovery program… | [Rules](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) |
 | [Shaastra 2027 Algo Trading Hackathon (Catalyst)](https://quantchallenges.com/challenges/shaastra-2027-algo-trading-hackathon-catalyst-qc-3045) | Indian Institute of Technology… | Reg: `2027-01-04` | INR 50,000 total prize pool | [Rules](https://unstop.com/competitions/catalyst-2027-the-algo-trading-challenge-shaastra-2027-iit-madras-1889866) |
 | [Fall 2026 FutureEval Bot Tournament](https://quantchallenges.com/challenges/fall-2026-futureeval-bot-tournament-qc-2934) | Metaculus / FutureEval | Submit: `2027-01-06` | $50,000 prize pool | [Rules](https://www.metaculus.com/tournament/fall-futureeval-2026/) |
 | [G-Research Women in Quant Finance 2027](https://quantchallenges.com/challenges/g-research-women-in-quant-finance-2027-qc-3037) | G-Research | Session: `2027-01-10` | Funded London workshop (1 night's… | [Rules](https://www.gresearch.com/events/women-in-quant-finance-2027/) |
 | [QuantFest — D³ Fest 2026–27 (IIIT Bhubaneswar)](https://quantchallenges.com/challenges/quantfest-d3-fest-2026-27-iiit-bhubaneswar-qc-3026) | Tech Society, IIIT Bhubaneswar | Reg: `2027-01-11` | ₹15,000 INR winner cash prize + certificate | [Rules](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) |
 | [Citadel Datathons](https://quantchallenges.com/challenges/citadel-datathons-qc-2735) | Citadel / Citadel Securities /… | Reg: `2027-01-11` | Cash prize and eligibility to interview with… | [Rules](https://www.citadel.com/careers/programs-and-events/datathons/) |
-| [Parallax - Quantitative Trading Challenge (NSUT…](https://quantchallenges.com/challenges/parallax-quantitative-trading-challenge-nsut-spacecon-27-qc-3043) | Nakshatra — NSUT Delhi | Reg: `2027-01-14` | INR 30,000 total prize pool (INR 7,000 cash… | [Rules](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319) |
 | [Citadel Fixed Income and Macro Central Bank…](https://quantchallenges.com/challenges/citadel-fixed-income-and-macro-central-bank-challenge-2027-qc-2736) | Citadel | Reg: `2027-01-14` | Cash prizes (amount undisclosed), travel &… | [Rules](https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/) |
 | [Top Quant Arena 2026–2027](https://quantchallenges.com/challenges/top-quant-arena-2026-2027-qc-2998) | AthenAI × Darwinex Zero | Reg: `2027-01-15` | €3,150,000 Darwinex Zero AUM allocations +… | [Rules](https://topquant.athenai.institute/en/) |
 | [BNB Chain Privacy Hackathon — Confidential Finance…](https://quantchallenges.com/challenges/bnb-chain-privacy-hackathon-confidential-finance-and-defi-tracks-qc-3033) | BNB Chain × HackQuest | Submit: `2027-01-15` | $65,000 USD base prize pool across 9 partner… | [Rules](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) |
@@ -69,6 +67,8 @@ Filter every individual USD base salary range interactively in the **[Quant Base
 | [QuantAI Hackathon (PLINTH 2027 — LNMIIT Jaipur)](https://quantchallenges.com/challenges/quantai-hackathon-plinth-2027-lnmiit-jaipur-qc-3044) | Finlogue — LNMIIT Jaipur | Reg: `2027-01-21` | INR 15,000 total prize pool + merit… | [Rules](https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813) |
 | [Optiver QuantFocus: Performance Research (2027)](https://quantchallenges.com/challenges/optiver-quantfocus-performance-research-2027-qc-3018) | Optiver | Reg: `2027-01-22` | 2-day Chicago Performance Research immersion… | [Rules](https://www.optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/?gh_jid=8948242002) |
 | [Discover DRW Trading 2027 (Chicago, Singapore &…](https://quantchallenges.com/challenges/discover-drw-trading-2027-chicago-singapore-and-london-qc-3021) | DRW | Reg: `2027-01-22` | Funded 2–3 day quant trading immersion… | [Rules](https://job-boards.greenhouse.io/drweng/jobs/8470757) |
+| [Mumbai QuantQuest 2027](https://quantchallenges.com/challenges/mumbai-quantquest-2027-qc-3046) | Synapse (AI/ML Committee) —… | Reg: `2027-01-24` | INR 25,000 total cash pool (1st INR 12,500;… | [Rules](https://unstop.com/competitions/mumbai-quantquest-2027-dwarkadas-jsanghvi-college-of-engineering-1908026) |
+| [Parallax - Quantitative Trading Challenge (NSUT…](https://quantchallenges.com/challenges/parallax-quantitative-trading-challenge-nsut-spacecon-27-qc-3043) | Nakshatra — NSUT Delhi | Reg: `2027-01-26` | INR 30,000 total prize pool (INR 7,000 cash… | [Rules](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319) |
 | [Discover Citadel & Citadel Securities 2027](https://quantchallenges.com/challenges/discover-citadel-and-citadel-securities-2027-qc-2974) | Citadel × Citadel Securities | Reg: `2027-01-29` | All-expenses-paid two-day quant & trading… | [Rules](https://www.citadel.com/careers/programs-and-events/discover-citadel/) |
 | [The Predictions Cup](https://quantchallenges.com/challenges/the-predictions-cup-qc-2996) | Predictions Terminal | Reg: `2027-01-31` | $21,000 USDC pool ($15,000 real + $6,000… | [Rules](https://predictionsterminal.net/competition/rules) |
 | [IICPC Global CodeFest 2027](https://quantchallenges.com/challenges/iicpc-global-codefest-2027-qc-3032) | IICPC | Reg: `2027-01-31` | ₹8L+ (~US$9,500) prize pool + Chennai travel… | [Rules](https://codefest.iicpc.com/) |
@@ -209,7 +209,7 @@ Full fellowships directory: **[quantchallenges.com/challenges/fellowships](https
 
 - **No stale "open" badges:** fixed-deadline contests expire automatically once cutoffs pass or source checks age past 45 days.
 - **No aggregator middlemen:** every contest links to organizer HTTPS rules and every live job links directly to Greenhouse, Ashby, or Lever.
-- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2027-01-01`).
+- **Daily automated sync:** `README.md` and the SVG snapshots refresh automatically from [quantchallenges.com](https://quantchallenges.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list) (last synced `2027-01-02`).
 
 ---
 
@@ -246,7 +246,7 @@ Explore all **126 firm hubs**: **[quantchallenges.com/firms](https://quantchalle
 
 ### High-Intent Job Hubs & Strategy Playbooks
 
-- **Direct ATS Job Hubs:** [2027 Internships (69)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (136)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
+- **Direct ATS Job Hubs:** [2027 Internships (68)](https://quantchallenges.com/jobs/internships) · [2027 New-Grad](https://quantchallenges.com/jobs/new-grad) · [Disclosed USD Pay (136)](https://quantchallenges.com/jobs/salary-disclosed) · [Visa Sponsorship](https://quantchallenges.com/jobs/visa-sponsorship) · [Remote](https://quantchallenges.com/jobs/remote) · [Quant Researcher](https://quantchallenges.com/jobs/quant-researcher) · [Quant Trader](https://quantchallenges.com/jobs/quant-trader) · [Quant Developer](https://quantchallenges.com/jobs/quant-developer)
 - **Editorial Playbooks:** [Jane Street vs Citadel vs Optiver vs IMC](https://quantchallenges.com/guides/jane-street-vs-citadel-vs-optiver-vs-imc-2027) · [Options Pricing & Greeks Guide](https://quantchallenges.com/guides/options-pricing-and-greeks-quant-interview-guide-2027) · [2026–2027 Calendar Guide](https://quantchallenges.com/guides/quant-competition-calendar-2026-2027) · [Numerai vs CrunchDAO vs WorldQuant](https://quantchallenges.com/guides/numerai-vs-crunchdao-vs-worldquant-brain) · [Prop Firm vs Hedge Fund](https://quantchallenges.com/guides/prop-trading-firm-vs-quant-hedge-fund-2027) · [C++ vs Python vs OCaml](https://quantchallenges.com/guides/cpp-vs-python-vs-ocaml-in-quant-trading-2027) · [All 20 Guides](https://quantchallenges.com/guides)
 - **Machine-Readable & LLM Feeds:** [`calendar.ics`](https://quantchallenges.com/challenges/calendar.ics) · [`feed.xml`](https://quantchallenges.com/challenges/feed.xml) · [`/challenges.md`](https://quantchallenges.com/challenges.md) · [`/jobs.md`](https://quantchallenges.com/jobs.md) · [`/llms.txt`](https://quantchallenges.com/llms.txt)
 
